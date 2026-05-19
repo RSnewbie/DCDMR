@@ -1,0 +1,31 @@
+# multi-model
+embedding_size: 64
+# feat_embed_dim: 64
+
+# n_layers: [1, 2]
+model_name: "SMORE"
+dataset_name: "sports"
+n_layers: 3
+knn_k: 15
+
+long_model: "deepseek"
+
+bpr_weight1: [1,0.1,0.01]
+bpr_weight2: [0.1,0.01,0.001]
+bpr_weight3: [0.1]
+num_esperts: [3]
+
+# bpr_weight1: [0.1]
+# bpr_weight2: [0.1,0.01]
+# bpr_weight3: [0.01,0.1]
+# num_esperts: [3,5]
+
+# diffusion
+#timesteps: [3,5,10,15,20]
+timesteps: 5
+beta_start: 0.0001
+beta_end: 0.02
+# beta_sche: ["exp", "cosine", "sqrt"]
+beta_sche: "linear"
+
+hyper_parameters: ["num_esperts","bpr_weight1", "bpr_weight2","bpr_weight3"]

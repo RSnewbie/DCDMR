@@ -1,0 +1,58 @@
+embedding_size: 64
+feat_embed_dim: 64
+cf_model: lightgcn
+
+#baby
+# n_ui_layers: [1, 2, 3]
+# n_mm_layers: [1, 2, 3]
+# n_hyper_layer: 2
+# hyper_num: [8]
+# keep_rate: [0.6]
+# alpha: 0.1
+# cl_weight : [0.1,0.01,0.001]
+# reg_weight : [1e-05, 0.0001]
+# beta : 0.1
+# head : 1
+# gama : [0.1]
+
+
+#clothing
+# n_ui_layers: [2]
+# n_mm_layers: [2]
+# n_hyper_layer: 2   
+# hyper_num: [8]
+# keep_rate: [0.6]
+# alpha: 0.1      
+# cl_weight : [0.1]
+# reg_weight : [1e-05]
+# beta : 0.1       
+# head : 1         
+# gama : [0.1]
+
+#sports
+n_ui_layers: [2]
+n_mm_layers: [1]
+n_hyper_layer: 2   
+hyper_num: [8]
+keep_rate: [0.6]
+alpha: 0.01      
+cl_weight : [0.001]
+reg_weight : [1e-05]
+beta : 0.1       
+head : 1         
+gama : [0.1]
+
+#baby
+# n_ui_layers: [3]
+# n_mm_layers: [3]
+# n_hyper_layer: 2   
+# hyper_num: [8]
+# keep_rate: [0.6]
+# alpha: 0.1      
+# cl_weight : [0.01]
+# reg_weight : [0.0001]
+# beta : 0.1       
+# head : 1         
+# gama : [0.1]
+
+hyper_parameters: ["n_ui_layers", "n_mm_layers", "reg_weight", "hyper_num", "keep_rate", "cl_weight", "gama"]

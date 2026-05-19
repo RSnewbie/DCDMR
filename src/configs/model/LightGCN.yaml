@@ -1,0 +1,23 @@
+embedding_size: 64
+is_multimodal_model: False
+n_layers: [3]
+reg_weight: [1e-06]
+hyper_parameters: ["n_layers", "reg_weight"]
+
+
+
+# baby
+# Tue 13 Jan 2026 15:56:50 INFO 	Parameters: ['seed', 'n_layers', 'reg_weight']=(999, 3, 0.01),
+# Valid: recall@10: 0.0494    recall@20: 0.0754    ndcg@10: 0.0261    ndcg@20: 0.0327    ,	
+# Test: recall@10: 0.0463    recall@20: 0.0750    ndcg@10: 0.0253    ndcg@20: 0.0327    	
+
+# sports
+# Tue 13 Jan 2026 18:17:26 INFO 	Parameters: ['seed', 'n_layers', 'reg_weight']=(999, 3, 0.01),
+# Valid: recall@10: 0.0566    recall@20: 0.0837    ndcg@10: 0.0306    ndcg@20: 0.0375    ,	
+# Test: recall@10: 0.0557    recall@20: 0.0853    ndcg@10: 0.0303    ndcg@20: 0.0379    	
+
+# clothing
+# Tue 13 Jan 2026 17:26:34 INFO Parameters: ['seed', 'n_layers', 'reg_weight']=(999, 3, 1e-06),	
+#  best valid: recall@10: 0.0359    recall@20: 0.0542    ndcg@10: 0.0194    ndcg@20: 0.0240    ,	
+#  best test: recall@10: 0.0342    recall@20: 0.0525    ndcg@10: 0.0187    ndcg@20: 0.0233    	
+

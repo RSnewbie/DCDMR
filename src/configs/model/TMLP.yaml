@@ -1,0 +1,23 @@
+embedding_size: 64
+feat_embed_dim: 64
+
+reg_weight: [0.01]
+num_fc_layers: 3
+hidden_dim: 512
+act_fn: 'tanh'
+v_dropout: 0
+t_dropout: 0
+alpha1: [0.2]
+alpha2: 0
+tau1: 1
+knn_k: 5
+n_ui_layers: 2
+adj_tensor_path: '/input0/4DKM/data/sports/mm_adj_freedomdsp_10_1.pt'
+mm_image_weight: 0.1
+
+learning_rate: [0.005]
+dropout: 0.8
+aggr_mode: ['add']
+
+hyper_parameters: ["reg_weight", "alpha1", "learning_rate", "aggr_mode"]
+
